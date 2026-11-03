@@ -1,0 +1,247 @@
+.home{
+    padding: 0;
+    margin: 0;
+}
+.home-container2{
+    display: flex;
+    min-width: 1133px;
+}
+.home-menu-box{
+    width: 233px;
+}
+.menu-01{
+    margin-top: 10px; margin-left: 5px;
+    display: flex;
+}
+.head-title{
+    font-size: 20px;
+    color: #000;
+    margin-left: 10px;
+}
+.title-01{
+    font-size: 24px;
+    font-weight: bold;
+}
+.title-02{
+    font-size: 12px;
+    font-weight: bold;
+    color: #0b0b0b;
+    margin-top: 10px;
+    margin-left: 8px;
+}
+.menu-img{
+    width: 36px;
+    height: 43px;
+}
+.menu-02{
+    padding-top: 60px;
+}
+/* .menu-list{
+    
+} */
+.menu-item{
+    display: flex;
+    margin-left: 5px;
+    align-items: center;
+    margin-top: 32px;
+}
+.menu-item-img{
+    width: 37px;
+    height: 37px;
+}
+.menu-item-01{
+    width: 50px;
+}
+.menu-item-02{
+    font-size: 20px;
+    word-wrap: break-word;
+    width: 160px;
+}
+
+.menu-03{
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+}
+.logout-01{
+    font-size: 15px;
+    line-height: 30px;
+    padding-left: 20px;
+}
+.logout-02{
+    font-size: 26px;
+    font-weight: 500;
+    width: 160px;
+    height: 50px;
+    line-height: 45px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #9f9f9f;
+    margin-top: 4px;
+}
+
+
+.home-right-box{
+    width: calc(100% - 233px);
+    background: #274687;
+    height: 100vh;
+}
+.right-hello{
+    font-size: 24px;
+    color: #fff;
+    padding-top: 10px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+.right-rating{
+    background-color: #fff;
+    width: 94%;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 50px;
+    color:#000;
+    font-weight: bold;
+}
+.rating-01{
+    color:#35528c;
+    font-size: 27px;
+    position: relative;
+    width: 100%;
+}
+.rating-02{
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+}
+.rating-04{
+    width: 1px;
+    height: 40px;
+    border-right: 1px solid #dcdcdc;
+    margin: 15px 15px;
+}
+.rating-05{
+    font-size: 27px;
+    display: flex;
+    align-items: center;
+}
+.rating-btn{
+    position: absolute;
+    right: 5px;
+    top: -4px;
+    background-color: #3e5893;
+    color: #fff;
+    padding: 7px;
+    width: 150px;
+    text-align: center;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+/* 右下内容 */
+.right-con-box{
+    display: flex;
+    width: 94%;
+    margin: auto;
+    margin-top: 85px;
+    justify-content: space-between;
+}
+/* 右下指定的学生框 */
+.right-assigned{
+    width: 40%;
+    padding: 10px 5px;
+    background-color: #fff;
+    border-radius: 10px;
+    min-height: 410px;
+}
+.assigned-01{
+    color:#35528c;
+    font-size: 27px;
+    font-weight: bold;
+    width: 100%;
+}
+.assigned-02{
+    margin-top: 30px;
+}
+.assigned-item{
+    display: flex;
+    margin-bottom: 80px;
+    align-items: center;
+}
+.assigned-item-01{
+    width: 38px;
+}
+.assigned-item-img{
+    width: 35px;
+    height: 37px;
+}
+.assigned-item-02{
+    font-size: 20px;
+    background-color: #274687;
+    color: #fff;
+    width: 85%;
+    height: 47px;
+    line-height: 45px;
+    padding-left: 20px;
+    border-radius: 10px;
+}
+
+/* 右下任务框 */
+.right-task{
+    width: 50%;
+    padding: 10px 5px;
+    background-color: #fff;
+    border-radius: 10px;
+    min-height: 410px;
+}
+.task-01{
+    color:#35528c;
+    font-size: 27px;
+    font-weight: bold;
+    width: 100%;
+    text-align: center;
+}
+.task-02{
+    width: 95%;
+    margin: auto;
+    margin-top: 30px;
+}
+.task-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.task-item-box{
+    display: flex;
+    align-items: center;
+    width: 80%;
+}
+.task-item-01{
+    width: 80px;
+}
+.task-item-img{
+    width: 55px;
+    height: 55px;
+}
+.task-item-02{ 
+    font-size: 24px;
+    width: 70%;
+    font-weight: bold;
+}
+.task-item-03{
+    font-size: 20px;
+    background-color: #3e5893;
+    color: #fff;
+    width: 20%;
+    height: 34px;
+    line-height: 32px;
+    border-radius: 5px;
+    text-align: center;
+}
+.task-item-line{
+    width: 75%;
+    height: 1px;
+    border-bottom: 1px solid #dcdcdc;
+    margin: 30px 15px;
+}
